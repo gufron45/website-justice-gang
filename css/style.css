@@ -1,0 +1,310 @@
+.logo {
+    background-position: center;
+    height: 50px;
+    width: 50px;
+    background-color: chocolate;
+    background-image: url("../asset/justice.jpg");
+    background-size: cover;
+    border-radius: 50%;
+}
+
+.header-utama {
+        display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0;
+    background-image: url("../asset/backgroundAbu.jpg");
+    
+}
+
+.design-body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navigasi-utama {
+    display: flex;
+    gap: 10px;
+}
+.navigasi-home {
+    border:2px solid black;
+    padding: 7px;
+}
+.navigasi-about {
+    border:2px solid black;
+    padding: 7px;
+}
+.navigasi-portofolio {
+    border:2px solid black;
+    padding: 7px;
+}
+.navigasi-message {
+    border:2px solid black;
+    padding: 7px;
+}
+
+.header-utama {
+    margin-bottom: 0;
+}
+
+.main {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+.main-home {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+.header-home {
+    margin-top: 0;
+}
+
+section {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+h1, h2, h3, p {
+    margin-top: 0;
+}
+
+.main {
+    margin-top: 0;
+}
+
+.main-home {
+    min-height: 500px;
+    background-image: url("../asset/BackgroundPutih.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.header-home {
+    text-align: center;
+}
+
+.perkenalan {
+    text-align: center;
+    font-size: 20px;
+    margin-top: -15px;
+}
+
+.justice-gang {
+    background-image: url("../asset/theGang.jpg");
+    height: 300px;
+    width: 500px;
+    background-size: cover;
+    background-position: center;
+    margin: 20px auto 0 auto;
+    border-radius: 10px;
+}
+
+.main-about {
+    min-height: 500px;
+    background-image: url("../asset/BackgroundPutih.jpg");
+    background-size: cover;
+}
+
+.header-about {
+    text-align: center;
+}
+
+.perkenalan-about {
+    text-align: center;
+    font-size: 20px;
+    margin-top: -15px;
+}
+
+.member-logos {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.hero-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+.guy-logo {
+    height: 100px;
+    width: 100px;
+    background-image: url("../asset/guy.jpeg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    border: 2px solid black;
+    margin-bottom: 8px;
+}
+
+.mr-terrific-logo {
+    height: 100px;
+    width: 100px;
+    background-image: url("../asset/terrific.jpeg");
+    background-size: cover;
+    background-position: top;
+    border-radius: 50%;
+    border: 2px solid black;
+    margin-bottom: 8px;
+}
+
+.hawkgirl-logo {
+    height: 100px;
+    width: 100px;
+    background-image: url("../asset/hawkgirl.jpeg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    border: 2px solid black;
+    margin-bottom: 8px;
+}
+
+.metamorpho-logo {
+    height: 100px;
+    width: 100px;
+    background-image: url("../asset/metamorpho.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    border: 2px solid black;
+    margin-bottom: 8px;
+}
+.main-portofolio {
+    min-height: 500px;
+    background-image: url("../asset/BackgroundPutih.jpg");
+    background-size: cover;
+}
+
+.header-portofolio {
+    text-align: center;
+}
+
+.perkenalan-portofolio {
+    text-align: center;
+    font-size: 20px;
+    margin-top: -15px;
+}
+
+.portofolio-pictures {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: 20px;
+    flex-wrap: wrap;}
+
+.kaiju {
+    height: 200px;
+    width: 300px;
+    background-image: url("../asset/kaiju.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    border: 2px solid black;
+}
+
+.boravian {
+    height: 200px;
+    width: 300px;
+    background-image: url("../asset/boravia.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    border: 2px solid black;
+}
+
+.metropolis {
+    height: 200px;
+    width: 300px;
+    background-image: url("../asset/metropolis.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    border: 2px solid black;
+}
+
+.main-message {
+    min-height: 500px;
+    background-image: url("../asset/BackgroundPutih.jpg");
+    background-size: cover;
+}
+.header-message {
+    text-align: center;
+}
+.nama-pengunjung {
+    padding: 5px;
+    margin-top: 10px;
+    width: 300px;
+}
+.nomor-pengunjung {
+    padding: 5px;
+    margin-top: 10px;
+    width: 300px;
+}
+.email-pengunjung {
+    padding: 5px;
+    margin-top: 10px;
+    width: 300px;
+}
+.pesan {
+    padding: 5px;
+    margin-top: 10px;
+    width: 300px;
+    height: 100px;
+    resize: none;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: rgb(0, 0, 0);
+    background-image: url("../asset/backgroundAbu.jpg");
+}
+
+@media (max-width: 600px) {
+    .header-utama, .navigasi-utama {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .main, .main-home, .main-about, .main-portofolio, .main-message, section {
+        padding: 10px;
+        margin: 0;
+    }
+
+    .member-logos {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .hero-card {
+        width: 90vw;
+        max-width: 350px;
+    }
+
+    #data-hero, #hasil {
+        width: 90vw !important;
+        min-width: unset;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+
+    form {
+        flex-direction: column !important;
+        gap: 20px !important;
+    }
+
+    .portofolio-pictures {
+        flex-direction: column;
+        align-items: center;
+    }
+}
